@@ -1,0 +1,1 @@
+"""ClimaGest application package."""
